@@ -3,7 +3,8 @@ import time
 VIGILANTE BOT COMPRAVENTA by Lorenzo
 Réplica en Python del cBot CLAUDE-VIGILANTE-MULTI-TF-BOT con la configuración
 que salió positiva en el oro:
-  - 4 temporalidades: M30, H1, H2, H4 (los 4 indicadores de siempre)
+  - 4 temporalidades: M30, H1, H2, H4 (los 4 indicadores de siempre) en divisas;
+    H1, H2, H4, H8 en oro, plata, bitcoin y petróleo WTI (salen cuando falla H1)
   - ENTRADA: COMPRA cuando las 4 se alinean positivas por primera vez
              (alineación nueva); VENDE cuando se alinean negativas.
   - SALIDA:  con 1 temporalidad (M30): cierra cuando M30 deja de cumplir,
@@ -33,8 +34,10 @@ BF, BS, BG, NL = 12, 26, 9, 5          # MACD cascada
 EB, EC = 18, 5                         # EMA cascada
 INVERTIR = False
 TFS = [("M30", 30), ("H1", 60), ("H2", 120), ("H4", 240)]
-# Mercados con temporalidades propias (el petróleo va mejor un escalón más lento: probado 1 año en H1-H8)
-TFS_MERCADO = {"PETRÓLEO WTI": [("H1", 60), ("H2", 120), ("H4", 240), ("H8", 480)]}
+# Materias primas con temporalidades propias: H1-H2-H4-H8, saliendo cuando falla H1
+# (decidido por Lorenzo tras probarlo 1 año y 18 meses en los cuatro mercados)
+_H1H8 = [("H1", 60), ("H2", 120), ("H4", 240), ("H8", 480)]
+TFS_MERCADO = {"ORO": _H1H8, "PLATA": _H1H8, "BITCOIN": _H1H8, "PETRÓLEO WTI": _H1H8}
 TF_SALIDA = 1                          # salir con las N temporalidades más pequeñas (modo Todas)
 DIAS_SIM = 25                          # días de M30 que se re-simulan en cada ejecución
 VENTANA_H = 8                          # se avisan señales de como mucho hace 8 h (por retrasos de GitHub)
