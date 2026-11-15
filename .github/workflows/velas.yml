@@ -1,0 +1,53 @@
+name: Velas para el gráfico de la app BOLSA
+
+# 16/11/2026: antes cada radar/robot guardaba las velas al final y la app tenía que esperar ~2 min más.
+# Ahora el radar/robot termina en cuanto tiene el resultado, y las velas se guardan aquí, aparte, justo después.
+on:
+  workflow_run:
+    workflows:
+      - "Vigilante BOT COMMODITIES"
+      - "Vigilante COMMODITIES RADAR 5 TEMPORALIDADES 2 SALIDAS"
+      - "Vigilante FOREX RADAR 5 TEMPORALIDADES 2 SALIDAS"
+      - "Vigilante RADAR M30-H1-H2-H4"
+      - "Vigilante RADAR M5-M15-M30-H1"
+      - "Vigilante RADAR M5-M30-H1-H2"
+      - "Vigilante RADAR M5-M30-H1-H2-H4"
+      - "Vigilante RADAR M5-M15-M30"
+      - "Vigilante RADAR M5-M15-M30-H1-H2-H4"
+      - "Vigilante BOT COMPRAVENTA"
+      - "Vigilante RADAR CAMBIO TENDENCIAS"
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: velas
+  cancel-in-progress: true   # si se lanzan varios seguidos, solo cuenta el último
+
+jobs:
+  velas:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      CTRADER_CLIENT_SECRET: ${{ secrets.CTRADER_CLIENT_SECRET }}
+      RADAR_FUENTE: ctrader
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Guardar velas para el gráfico de la app BOLSA
+        run: |
+          python velas.py
+          git config user.name "vigilante-velas"
+          git config user.email "vigilante-velas@users.noreply.github.com"
+          git add velas velas_ct
+          if ! git diff --cached --quiet; then
+            git commit -m "Velas para el gráfico de la app"
+            for i in 1 2 3 4 5; do git pull --rebase -X theirs origin main && git push origin HEAD:main && break; sleep $((RANDOM % 5 + 2)); done
+          fi
