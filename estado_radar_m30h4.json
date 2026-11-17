@@ -16,10 +16,10 @@
  "USD/CHF": 1,
  "USD/CNH": 0,
  "USD/JPY": 0,
- "BITCOIN": -1,
+ "BITCOIN": 0,
  "ORO": -1,
- "PALADIO": 0,
- "PETROLEO WTI": 0,
+ "PALADIO": -1,
+ "PETROLEO WTI": -1,
  "PLATA": -1,
  "PLATINO": -1,
  "IBEX 35": 1,
@@ -29,7 +29,7 @@
  "NASDAQ": 0,
  "DAX": 0,
  "DIA (SUPERMERCADOS D": 1,
- "APPLE": 1,
+ "APPLE": 0,
  "NVIDIA": -1,
  "CHF/JPY": 0
 }
