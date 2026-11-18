@@ -12,7 +12,7 @@ EUR/GBP: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
 EUR/JPY: baja ⬇️. El sistema está en CORTO desde el 18/11 04:30 a 175.223. Si no entraste, no entres ahora: espera al próximo aviso.
 
-GBP/USD: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
+GBP/USD: baja ⬇️. El sistema está en CORTO desde el 18/11 08:30 a 1.31790. Si no entraste, no entres ahora: espera al próximo aviso.
 
 USD/CNH: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
@@ -20,7 +20,7 @@ EUR/CNH: baja ⬇️. El sistema está en CORTO desde el 18/11 01:00 a 7.32873. 
 
 USD/CHF: sube ⬆️. El sistema está en LARGO desde el 18/11 00:00 a 0.84057. Si no entraste, no entres ahora: espera al próximo aviso.
 
-GBP/CHF: sube ⬆️. El sistema está en LARGO desde el 17/11 15:00 a 1.10901. Si no entraste, no entres ahora: espera al próximo aviso.
+GBP/CHF: sube ⬆️. El sistema está en LARGO desde el 18/11 14:30 a 1.10932. Si no entraste, no entres ahora: espera al próximo aviso.
 
 EUR/CHF: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
@@ -28,10 +28,10 @@ USD/JPY: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
 EUR/CAD: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
-EUR/AUD: sube ⬆️. El sistema está en LARGO desde el 18/11 06:00 a 1.63540. Si no entraste, no entres ahora: espera al próximo aviso.
+EUR/AUD: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
 GBP/CAD: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
-GBP/AUD: sube ⬆️. El sistema está en LARGO desde el 13/11 12:30 a 1.94929. Si no entraste, no entres ahora: espera al próximo aviso.
+GBP/AUD: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
 GBP/JPY: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
