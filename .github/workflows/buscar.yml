@@ -32,6 +32,7 @@ jobs:
       - run: pip install -r requirements.txt
       - name: Buscar y guardar velas
         env:
+          CTRADER_CLIENT_SECRET: ${{ secrets.CTRADER_CLIENT_SECRET }}
           Q: ${{ github.event.inputs.q }}
           ID: ${{ github.event.inputs.id }}
         run: python buscar.py "$Q" "$ID" || (sleep 15 && python buscar.py "$Q" "$ID")

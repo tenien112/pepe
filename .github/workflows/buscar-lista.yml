@@ -31,6 +31,7 @@ jobs:
           sparse-checkout: |
             catalogo.py
             lista.py
+            ctrader_simbolos.json
           sparse-checkout-cone-mode: false
       - name: Buscar
         env:

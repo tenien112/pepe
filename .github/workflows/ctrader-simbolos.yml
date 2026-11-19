@@ -1,0 +1,32 @@
+name: Lista de símbolos de cTrader (BUSCAR VALOR, app BOLSA)
+
+on:
+  schedule:
+    - cron: "41 4 * * 1"      # cada lunes
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  simbolos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Descargar lista de símbolos
+        env:
+          CTRADER_CLIENT_SECRET: ${{ secrets.CTRADER_CLIENT_SECRET }}
+        run: python ct_lista.py
+      - name: Guardar
+        run: |
+          git config user.name "ctrader-simbolos"
+          git config user.email "ctrader-simbolos@users.noreply.github.com"
+          git add ctrader_simbolos.json
+          git commit -m "Lista de símbolos de cTrader" || exit 0
+          for i in 1 2 3 4 5; do git pull --rebase -X theirs origin main && git push origin HEAD:main && break; sleep 3; done
