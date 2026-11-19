@@ -1,1 +1,1 @@
-{"id":"1794841596977","q":"=DIA.MC","hora":1794841635,"ok":true,"alternativas":[{"ticker":"DIA.MC","nombre":"DIA (Supermercados DIA)","tipo":"Acción","bolsa":"Madrid"}],"sim":"B_DIA_MC","ticker":"DIA.MC","nombre":"DIA (Supermercados DIA)","tipo":"Acción","bolsa":"Madrid","tv":"BME:DIA"}
+{"id":"1795115004408","q":"=ANT","hora":1795115024,"ok":false,"alternativas":[{"ticker":"ANT","nombre":"","tipo":"","bolsa":""}],"error":"No he encontrado ese valor o Yahoo no tiene velas de él."}
