@@ -1,1 +1,1 @@
-{"id":"1795115004408","q":"=ANT","hora":1795115024,"ok":false,"alternativas":[{"ticker":"ANT","nombre":"","tipo":"","bolsa":""}],"error":"No he encontrado ese valor o Yahoo no tiene velas de él."}
+{"id":"prueba-claude","q":"=ANT","hora":1795115666,"ok":true,"alternativas":[{"ticker":"ANT","nombre":"","tipo":"","bolsa":""}],"sim":"B_ANT","ticker":"ANT","nombre":"ANT","tipo":"","bolsa":"","tv":"ANT"}
