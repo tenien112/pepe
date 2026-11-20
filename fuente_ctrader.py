@@ -3,6 +3,7 @@
 # Las descargas de varios tickers a la vez (velas.py, gráfico de siempre) y lo que no está en cTrader
 # (platino, acciones…) siguen yendo a Yahoo. Si cTrader falla, todo vuelve a Yahoo solo.
 import os, time
+import ntfy_seguro   # envíos a ntfy por IPv4 y con reintentos
 import pandas as pd
 import yfinance as yf
 

@@ -6,6 +6,7 @@ Avisa al móvil (ntfy) cuando EMPIEZA una coincidencia nueva en COMUNES M5-H4 de
 Lo lanza el despertador cada 30 minutos (dentro de vigilante.yml). Guarda las coincidencias
 en estado_comunes_m5h4.json para avisar solo de las nuevas.
 """
+import ntfy_seguro   # envíos a ntfy por IPv4 y con reintentos
 import sys, json, os, unicodedata
 import pandas as pd, requests
 import vigilante_radar_m5h4 as R

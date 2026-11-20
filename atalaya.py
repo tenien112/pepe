@@ -2,6 +2,7 @@
 # Mismo algoritmo que la app ATALAYA (tenien112/faro): ruta Argelia-Cartagena en 3 puntos,
 # oleaje (3 modelos) + viento (4 modelos) de Open-Meteo, patera (20 h) y taxi (5 h),
 # temporada y franjas horarias. Envía un aviso diario al móvil por ntfy.
+import ntfy_seguro   # envíos a ntfy por IPv4 y con reintentos
 import sys, math, datetime as dt
 import requests
 from zoneinfo import ZoneInfo
