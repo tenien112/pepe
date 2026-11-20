@@ -1,1 +1,1 @@
-{"id":"1795188808794","q":"=SAN.MC","hora":1795188836,"ok":true,"alternativas":[{"ticker":"SAN.MC","nombre":"Banco Santander","tipo":"Acción","bolsa":"Madrid"}],"sim":"B_SAN_MC","ticker":"SAN.MC","nombre":"Banco Santander","tipo":"Acción","bolsa":"Madrid","tv":"BME:SAN"}
+{"id":"1795188860220","q":"=^IBEX","hora":1795188887,"ok":true,"alternativas":[{"ticker":"^IBEX","nombre":"IBEX 35","tipo":"Índice","bolsa":"Madrid"}],"sim":"B__IBEX","ticker":"^IBEX","nombre":"IBEX 35","tipo":"Índice","bolsa":"Madrid","tv":"BME:IBC"}
