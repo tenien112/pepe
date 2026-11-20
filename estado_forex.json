@@ -1,10 +1,10 @@
 {
  "EUR/USD": 0,
  "EUR/GBP": 0,
- "EUR/JPY": 0,
- "GBP/USD": 0,
- "USD/JPY": 1,
- "GBP/JPY": 0,
+ "EUR/JPY": -1,
+ "GBP/USD": -1,
+ "USD/JPY": 0,
+ "GBP/JPY": -1,
  "EUR/AUD": 1,
  "EUR/CAD": 0,
  "AUD/USD": 0,
@@ -28,9 +28,10 @@
  "S&P 500": -1,
  "NASDAQ": -1,
  "DAX": 0,
- "DIA (SUPERMERCADOS D": 1,
+ "DIA (SUPERMERCADOS D": 0,
  "NVIDIA": -1,
- "IBERDROLA": 1,
+ "IBERDROLA": 0,
  "APPLE": 0,
- "CHF/JPY": 0
+ "CHF/JPY": -1,
+ "ANTHROPIC, PBC": 1
 }
