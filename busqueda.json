@@ -1,1 +1,1 @@
-{"id":"1795188860220","q":"=^IBEX","hora":1795188887,"ok":true,"alternativas":[{"ticker":"^IBEX","nombre":"IBEX 35","tipo":"Índice","bolsa":"Madrid"}],"sim":"B__IBEX","ticker":"^IBEX","nombre":"IBEX 35","tipo":"Índice","bolsa":"Madrid","tv":"BME:IBC"}
+{"id":"1795372918478","q":"=BTC-USD","hora":1795373218,"ok":true,"alternativas":[{"ticker":"BTC-USD","nombre":"Bitcoin","tipo":"Cripto","bolsa":""}],"sim":"BTCUSD","ticker":"BTC-USD","nombre":"Bitcoin","tipo":"Cripto","bolsa":"","tv":"COINBASE:BTCUSD"}
