@@ -16,7 +16,7 @@
  "USD/CHF": 0,
  "USD/CNH": 0,
  "USD/JPY": 0,
- "BITCOIN": -1,
+ "BITCOIN": 0,
  "ORO": -1,
  "PALADIO": -1,
  "PETROLEO WTI": 0,
@@ -31,7 +31,7 @@
  "DIA (SUPERMERCADOS D": 0,
  "APPLE": 0,
  "NVIDIA": -1,
- "CHF/JPY": -1,
+ "CHF/JPY": 0,
  "IBERDROLA": 0,
  "ANTHROPIC, PBC": 1
 }
