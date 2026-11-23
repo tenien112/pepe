@@ -1,7 +1,7 @@
 {
  "AUD/USD": -1,
  "EUR/AUD": 0,
- "EUR/CAD": 0,
+ "EUR/CAD": -1,
  "EUR/CHF": 0,
  "EUR/CNH": -1,
  "EUR/GBP": 0,
@@ -18,7 +18,7 @@
  "USD/JPY": 0,
  "BITCOIN": 0,
  "ORO": 0,
- "PALADIO": 0,
+ "PALADIO": -1,
  "PETROLEO WTI": -1,
  "PLATA": 0,
  "PLATINO": 0,
@@ -33,5 +33,5 @@
  "NVIDIA": -1,
  "CHF/JPY": 0,
  "IBERDROLA": 0,
- "ANTHROPIC, PBC": 1
+ "ANTHROPIC, PBC": 0
 }
