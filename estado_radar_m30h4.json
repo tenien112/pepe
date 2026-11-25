@@ -10,7 +10,7 @@
  "GBP/AUD": 1,
  "GBP/CAD": 0,
  "GBP/CHF": 0,
- "GBP/JPY": 0,
+ "GBP/JPY": -1,
  "GBP/USD": 0,
  "USD/CAD": 0,
  "USD/CHF": 0,
@@ -33,5 +33,7 @@
  "NVIDIA": -1,
  "CHF/JPY": 0,
  "IBERDROLA": 0,
- "ANTHROPIC, PBC": 0
+ "ANTHROPIC, PBC": 0,
+ "MSCI ACWI": 0,
+ "MSCI ACWI IMI EX US": 0
 }
