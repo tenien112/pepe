@@ -24,7 +24,7 @@ permissions:
 
 concurrency:
   group: velas
-  cancel-in-progress: true   # si se lanzan varios seguidos, solo cuenta el último
+  cancel-in-progress: false  # 25/11/2026: no cortar la que ya está guardando velas; la siguiente espera en cola
 
 jobs:
   velas:
