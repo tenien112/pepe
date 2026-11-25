@@ -26,9 +26,9 @@ EUR/CHF: baja ⬇️. El sistema está en CORTO desde el 24/11 05:00 a 0.91801. 
 
 USD/JPY: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
-EUR/CAD: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
+EUR/CAD: baja ⬇️. El sistema está en CORTO desde el 24/11 21:00 a 1.56486. Si no entraste, no entres ahora: espera al próximo aviso.
 
-EUR/AUD: sube ⬆️. El sistema está en LARGO desde el 24/11 17:00 a 1.65290. Si no entraste, no entres ahora: espera al próximo aviso.
+EUR/AUD: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
 GBP/CAD: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
