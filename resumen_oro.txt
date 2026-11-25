@@ -28,10 +28,10 @@ USD/JPY: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
 EUR/CAD: baja ⬇️. El sistema está en CORTO desde el 24/11 21:00 a 1.56486. Si no entraste, no entres ahora: espera al próximo aviso.
 
-EUR/AUD: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
+EUR/AUD: sube ⬆️. El sistema está en LARGO desde el 25/11 04:00 a 1.65660. Si no entraste, no entres ahora: espera al próximo aviso.
 
 GBP/CAD: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
-GBP/AUD: sube ⬆️. El sistema está en LARGO desde el 24/11 17:00 a 1.97617. Si no entraste, no entres ahora: espera al próximo aviso.
+GBP/AUD: sube ⬆️. El sistema está en LARGO desde el 25/11 03:30 a 1.97713. Si no entraste, no entres ahora: espera al próximo aviso.
 
 GBP/JPY: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
