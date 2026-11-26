@@ -1,6 +1,6 @@
-ORO: baja ⬇️. El sistema está en CORTO desde el 24/11 17:00 a 3569.06. Si no entraste, no entres ahora: espera al próximo aviso.
+ORO: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
-PLATA: baja ⬇️. El sistema está en CORTO desde el 24/11 09:00 a 42.360. Si no entraste, no entres ahora: espera al próximo aviso.
+PLATA: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
 BITCOIN: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
@@ -22,16 +22,16 @@ USD/CHF: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
 GBP/CHF: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
-EUR/CHF: baja ⬇️. El sistema está en CORTO desde el 24/11 05:00 a 0.91801. Si no entraste, no entres ahora: espera al próximo aviso.
+EUR/CHF: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
 USD/JPY: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
-EUR/CAD: baja ⬇️. El sistema está en CORTO desde el 24/11 21:00 a 1.56486. Si no entraste, no entres ahora: espera al próximo aviso.
+EUR/CAD: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
-EUR/AUD: sube ⬆️. El sistema está en LARGO desde el 25/11 04:00 a 1.65660. Si no entraste, no entres ahora: espera al próximo aviso.
+EUR/AUD: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
 GBP/CAD: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
-GBP/AUD: sube ⬆️. El sistema está en LARGO desde el 25/11 03:30 a 1.97713. Si no entraste, no entres ahora: espera al próximo aviso.
+GBP/AUD: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
 GBP/JPY: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
