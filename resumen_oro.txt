@@ -6,17 +6,17 @@ BITCOIN: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
 PETRÓLEO WTI: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
-EUR/USD: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
+EUR/USD: baja ⬇️. El sistema está en CORTO desde el 30/11 02:00 a 1.09249. Si no entraste, no entres ahora: espera al próximo aviso.
 
 EUR/GBP: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
-EUR/JPY: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
+EUR/JPY: baja ⬇️. El sistema está en CORTO desde el 30/11 12:00 a 174.147. Si no entraste, no entres ahora: espera al próximo aviso.
 
-GBP/USD: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
+GBP/USD: baja ⬇️. El sistema está en CORTO desde el 30/11 12:00 a 1.30626. Si no entraste, no entres ahora: espera al próximo aviso.
 
 USD/CNH: baja ⬇️. El sistema está en CORTO desde el 27/11 17:00 a 6.65525. Si no entraste, no entres ahora: espera al próximo aviso.
 
-EUR/CNH: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
+EUR/CNH: baja ⬇️. El sistema está en CORTO desde el 27/11 18:00 a 7.27954. Si no entraste, no entres ahora: espera al próximo aviso.
 
 USD/CHF: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
@@ -30,8 +30,8 @@ EUR/CAD: baja ⬇️. El sistema está en CORTO desde el 27/11 14:00 a 1.56113. 
 
 EUR/AUD: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
-GBP/CAD: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
+GBP/CAD: baja ⬇️. El sistema está en CORTO desde el 30/11 14:30 a 1.86201. Si no entraste, no entres ahora: espera al próximo aviso.
 
 GBP/AUD: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
-GBP/JPY: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
+GBP/JPY: baja ⬇️. El sistema está en CORTO desde el 30/11 16:00 a 207.826. Si no entraste, no entres ahora: espera al próximo aviso.
