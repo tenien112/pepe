@@ -1,7 +1,7 @@
 {
  "AUD/USD": 0,
  "EUR/AUD": 0,
- "EUR/CAD": -1,
+ "EUR/CAD": 0,
  "EUR/CHF": 0,
  "EUR/CNH": 0,
  "EUR/GBP": 0,
@@ -33,7 +33,7 @@
  "CHF/JPY": 0,
  "DIA (SUPERMERCADOS D": 0,
  "IBERDROLA": 0,
- "ANTHROPIC, PBC": 0,
+ "ANTHROPIC, PBC": 1,
  "MSCI ACWI": 0,
  "MSCI ACWI IMI EX US": 0
 }
