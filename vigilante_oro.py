@@ -21,6 +21,7 @@ import numpy as np, pandas as pd, yfinance as yf, requests
 import fuente_ctrader   # precios de cTrader (cuenta demo de Spotware); Yahoo de reserva
 
 MERCADOS = {"ORO": "GC=F", "PLATA": "SI=F", "BITCOIN": "BTC-USD", "PETRÓLEO WTI": "CL=F",
+            "PLATINO": "PL=F", "PALADIO": "PA=F", "ETHEREUM": "ETH-USD",   # 03/12/2026: los del BOT COMMODITIES
             "EUR/USD": "EURUSD=X", "EUR/GBP": "EURGBP=X", "EUR/JPY": "EURJPY=X",
             "GBP/USD": "GBPUSD=X", "USD/CNH": "USDCNH=X", "EUR/CNH": "EURCNH=X", "USD/CHF": "USDCHF=X",
             "GBP/CHF": "GBPCHF=X", "EUR/CHF": "EURCHF=X",
@@ -37,7 +38,8 @@ TFS = [("M30", 30), ("H1", 60), ("H2", 120), ("H4", 240)]
 # Materias primas con temporalidades propias: H1-H2-H4-H8, saliendo cuando falla H1
 # (decidido por Lorenzo tras probarlo 1 año y 18 meses en los cuatro mercados)
 _H1H8 = [("H1", 60), ("H2", 120), ("H4", 240), ("H8", 480)]
-TFS_MERCADO = {"ORO": _H1H8, "PLATA": _H1H8, "BITCOIN": _H1H8, "PETRÓLEO WTI": _H1H8}
+TFS_MERCADO = {"ORO": _H1H8, "PLATA": _H1H8, "BITCOIN": _H1H8, "PETRÓLEO WTI": _H1H8,
+               "PLATINO": _H1H8, "PALADIO": _H1H8, "ETHEREUM": _H1H8}
 TF_SALIDA = 1                          # salir con las N temporalidades más pequeñas (modo Todas)
 DIAS_SIM = 25                          # días de M30 que se re-simulan en cada ejecución
 VENTANA_H = 8                          # se avisan señales de como mucho hace 8 h (por retrasos de GitHub)
