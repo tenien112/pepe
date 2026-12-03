@@ -2,7 +2,7 @@ ORO: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
 PLATA: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
-BITCOIN: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
+BITCOIN: baja ⬇️. El sistema está en CORTO desde el 03/12 09:00 a 56133.01. Si no entraste, no entres ahora: espera al próximo aviso.
 
 PETRÓLEO WTI: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
@@ -10,7 +10,7 @@ EUR/USD: baja ⬇️. El sistema está en CORTO desde el 01/12 16:30 a 1.08662. 
 
 EUR/GBP: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
-EUR/JPY: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
+EUR/JPY: baja ⬇️. El sistema está en CORTO desde el 03/12 09:00 a 173.982. Si no entraste, no entres ahora: espera al próximo aviso.
 
 GBP/USD: baja ⬇️. El sistema está en CORTO desde el 02/12 14:30 a 1.30204. Si no entraste, no entres ahora: espera al próximo aviso.
 
@@ -18,7 +18,7 @@ USD/CNH: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
 EUR/CNH: baja ⬇️. El sistema está en CORTO desde el 01/12 18:30 a 7.24023. Si no entraste, no entres ahora: espera al próximo aviso.
 
-USD/CHF: sube ⬆️. El sistema está en LARGO desde el 01/12 14:30 a 0.84301. Si no entraste, no entres ahora: espera al próximo aviso.
+USD/CHF: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
 GBP/CHF: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
@@ -26,7 +26,7 @@ EUR/CHF: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
 USD/JPY: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
-EUR/CAD: baja ⬇️. El sistema está en CORTO desde el 01/12 16:00 a 1.54987. Si no entraste, no entres ahora: espera al próximo aviso.
+EUR/CAD: baja ⬇️. El sistema está en CORTO desde el 03/12 14:30 a 1.54367. Si no entraste, no entres ahora: espera al próximo aviso.
 
 EUR/AUD: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
