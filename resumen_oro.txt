@@ -12,13 +12,13 @@ PALADIO: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
 ETHEREUM: baja ⬇️. El sistema está en CORTO desde el 04/12 09:00 a 1545.34. Si no entraste, no entres ahora: espera al próximo aviso.
 
-EUR/USD: baja ⬇️. El sistema está en CORTO desde el 01/12 16:30 a 1.08662. Si no entraste, no entres ahora: espera al próximo aviso.
+EUR/USD: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
 EUR/GBP: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
-EUR/JPY: baja ⬇️. El sistema está en CORTO desde el 04/12 06:00 a 173.879. Si no entraste, no entres ahora: espera al próximo aviso.
+EUR/JPY: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
-GBP/USD: baja ⬇️. El sistema está en CORTO desde el 02/12 14:30 a 1.30204. Si no entraste, no entres ahora: espera al próximo aviso.
+GBP/USD: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
 USD/CNH: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
@@ -30,9 +30,9 @@ GBP/CHF: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
 EUR/CHF: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
-USD/JPY: sube ⬆️. El sistema está en LARGO desde el 04/12 08:00 a 160.843. Si no entraste, no entres ahora: espera al próximo aviso.
+USD/JPY: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
-EUR/CAD: baja ⬇️. El sistema está en CORTO desde el 03/12 14:30 a 1.54367. Si no entraste, no entres ahora: espera al próximo aviso.
+EUR/CAD: baja ⬇️. El sistema está en CORTO desde el 04/12 14:00 a 1.54192. Si no entraste, no entres ahora: espera al próximo aviso.
 
 EUR/AUD: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
@@ -40,4 +40,4 @@ GBP/CAD: baja ⬇️. El sistema está en CORTO desde el 01/12 15:00 a 1.85956. 
 
 GBP/AUD: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
-GBP/JPY: baja ⬇️. El sistema está en CORTO desde el 04/12 07:00 a 208.054. Si no entraste, no entres ahora: espera al próximo aviso.
+GBP/JPY: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
