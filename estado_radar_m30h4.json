@@ -1,6 +1,6 @@
 {
  "AUD/USD": 0,
- "EUR/AUD": 0,
+ "EUR/AUD": 1,
  "EUR/CAD": 0,
  "EUR/CHF": 0,
  "EUR/CNH": 0,
@@ -19,7 +19,7 @@
  "BITCOIN": 0,
  "ORO": 0,
  "PALADIO": 0,
- "PETROLEO WTI": 0,
+ "PETROLEO WTI": -1,
  "PLATA": 0,
  "PLATINO": 0,
  "IBEX 35": 0,
