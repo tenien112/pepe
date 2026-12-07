@@ -2,15 +2,15 @@ ORO: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
 PLATA: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
-BITCOIN: baja ⬇️. El sistema está en CORTO desde el 03/12 09:00 a 56133.01. Si no entraste, no entres ahora: espera al próximo aviso.
+BITCOIN: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
-PETRÓLEO WTI: baja ⬇️. El sistema está en CORTO desde el 04/12 18:00 a 83.41. Si no entraste, no entres ahora: espera al próximo aviso.
+PETRÓLEO WTI: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
 PLATINO: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
 PALADIO: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
-ETHEREUM: baja ⬇️. El sistema está en CORTO desde el 04/12 09:00 a 1545.34. Si no entraste, no entres ahora: espera al próximo aviso.
+ETHEREUM: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
 EUR/USD: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
@@ -26,17 +26,17 @@ EUR/CNH: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
 USD/CHF: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
-GBP/CHF: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
+GBP/CHF: sube ⬆️. El sistema está en LARGO desde el 07/12 01:00 a 1.10840. Si no entraste, no entres ahora: espera al próximo aviso.
 
 EUR/CHF: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
 USD/JPY: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
-EUR/CAD: baja ⬇️. El sistema está en CORTO desde el 04/12 14:00 a 1.54192. Si no entraste, no entres ahora: espera al próximo aviso.
+EUR/CAD: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
 EUR/AUD: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
-GBP/CAD: baja ⬇️. El sistema está en CORTO desde el 01/12 15:00 a 1.85956. Si no entraste, no entres ahora: espera al próximo aviso.
+GBP/CAD: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
 GBP/AUD: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
