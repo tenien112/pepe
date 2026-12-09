@@ -4,13 +4,13 @@ PLATA: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
 BITCOIN: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
-PETRÓLEO WTI: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
+PETRÓLEO WTI: 🔔 CIERRA EL CORTO. El sistema lo cerró el 09/12 14:00 a 82.98 (abierto el 07/12 17:00 a 83.44, ganas unos 0.46 por unidad). Si aún lo tienes abierto, ciérralo. Ahora: sin dirección clara.
 
 PLATINO: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
 PALADIO: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
-ETHEREUM: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
+ETHEREUM: 🔔 CIERRA EL CORTO. El sistema lo cerró el 09/12 09:00 a 1436.88 (abierto el 09/12 07:00 a 1418.78, pierdes unos 18.10 por unidad). Si aún lo tienes abierto, ciérralo. Ahora: sin dirección clara.
 
 EUR/USD: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
@@ -24,7 +24,7 @@ USD/CNH: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
 EUR/CNH: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
-USD/CHF: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
+USD/CHF: 🔔 CIERRA EL LARGO. El sistema lo cerró el 09/12 10:00 a 0.85509 (abierto el 09/12 08:00 a 0.85595, pierdes unos 9 pips). Si aún lo tienes abierto, ciérralo. Ahora: sin dirección clara.
 
 GBP/CHF: sube ⬆️. El sistema está en LARGO desde el 07/12 01:00 a 1.10840. Si no entraste, no entres ahora: espera al próximo aviso.
 
@@ -34,10 +34,10 @@ USD/JPY: sube ⬆️. El sistema está en LARGO desde el 09/12 02:30 a 160.885. 
 
 EUR/CAD: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
-EUR/AUD: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
+EUR/AUD: 🔔 CIERRA EL LARGO. El sistema lo cerró el 09/12 02:00 a 1.65010 (abierto el 08/12 15:30 a 1.65300, pierdes unos 29 pips). Si aún lo tienes abierto, ciérralo. Ahora: sin dirección clara.
 
 GBP/CAD: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
-GBP/AUD: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
+GBP/AUD: 🔔 CIERRA EL LARGO. El sistema lo cerró el 09/12 03:30 a 1.97439 (abierto el 08/12 03:00 a 1.97883, pierdes unos 44 pips). Si aún lo tienes abierto, ciérralo. Ahora: sin dirección clara.
 
-GBP/JPY: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
+GBP/JPY: 🔔 CIERRA EL CORTO. El sistema lo cerró el 08/12 07:00 a 208.597 (abierto el 07/12 16:00 a 208.248, pierdes unos 35 pips). Si aún lo tienes abierto, ciérralo. Ahora: sin dirección clara.
