@@ -213,7 +213,16 @@ def main():
             g = 1 if all(x == 1 for x in ult["est"]) else -1 if all(x == -1 for x in ult["est"]) else 0
             tend = txt_est(ult["est"]) + (" ALCISTA ⬆️" if g == 1 else " BAJISTA ⬇️" if g == -1 else " sin dirección clara")
             if ult["pos"] == 0:
-                linea = f"{mercado}: {tend}. No hay nada abierto. Espera el próximo aviso."
+                cie = eventos[-1] if eventos and eventos[-1]["tipo"].startswith("CIERRA") else None
+                if cie and ahora - pd.Timestamp(cie["t"]) <= pd.Timedelta(hours=48):
+                    t0, p0 = cie["entrada"]
+                    dif = cie["precio"] - p0 if cie["tipo"] == "CIERRA COMPRA" else p0 - cie["precio"]
+                    que = "LARGO" if cie["tipo"] == "CIERRA COMPRA" else "CORTO"
+                    linea = (f"{mercado}: 🔔 CIERRA EL {que}. El sistema lo cerró el {hora(cie['t'])} a {fmt(cie['precio'], mercado)} "
+                             f"(abierto el {hora(t0)} a {fmt(p0, mercado)}, {'ganas' if dif >= 0 else 'pierdes'} {txt_dif(dif, mercado)}). "
+                             f"Si aún lo tienes abierto, ciérralo. Ahora: {tend}.")
+                else:
+                    linea = f"{mercado}: {tend}. No hay nada abierto. Espera el próximo aviso."
             else:
                 t0, p0 = ult["entrada"]
                 que = "LARGO" if ult["pos"] == 1 else "CORTO"
