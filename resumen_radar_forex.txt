@@ -2,34 +2,34 @@ EUR/USD: M30. H1. H2. H4- H8- sin dirección clara. No hay nada abierto. Espera 
 
 EUR/GBP: M30. H1. H2. H4. H8- sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
-EUR/JPY: M30. H1. H2. H4. H8- sin dirección clara. No hay nada abierto. Espera el próximo aviso.
+EUR/JPY: M30+ H1. H2. H4. H8- sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
-GBP/USD: M30. H1. H2- H4- H8- sin dirección clara. No hay nada abierto. Espera el próximo aviso.
+GBP/USD: M30. H1. H2. H4- H8- sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
-USD/JPY: M30. H1. H2+ H4+ H8+ sin dirección clara. No hay nada abierto. Espera el próximo aviso.
+USD/JPY: M30+ H1+ H2+ H4+ H8+ ALCISTA ⬆️. El sistema está en LARGO desde el 09/12 02:30 a 160.885. Si no entraste, no entres ahora: espera al próximo aviso.
 
-GBP/JPY: M30- H1- H2- H4- H8- BAJISTA ⬇️. El sistema está en CORTO desde el 07/12 16:00 a 208.248. Si no entraste, no entres ahora: espera al próximo aviso.
+GBP/JPY: M30+ H1. H2. H4. H8- sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
-CHF/JPY: M30- H1- H2- H4- H8- BAJISTA ⬇️. El sistema está en CORTO desde el 02/12 21:00 a 189.365. Si no entraste, no entres ahora: espera al próximo aviso.
+CHF/JPY: M30. H1- H2- H4- H8- sin dirección clara. El sistema está en CORTO desde el 02/12 21:00 a 189.365. Si no entraste, no entres ahora: espera al próximo aviso.
 
-EUR/AUD: M30. H1. H2. H4. H8+ sin dirección clara. No hay nada abierto. Espera el próximo aviso.
+EUR/AUD: M30. H1. H2+ H4+ H8+ sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
-EUR/CAD: M30. H1. H2- H4- H8- sin dirección clara. No hay nada abierto. Espera el próximo aviso.
+EUR/CAD: M30. H1. H2. H4- H8- sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
-AUD/USD: M30. H1. H2- H4- H8- sin dirección clara. No hay nada abierto. Espera el próximo aviso.
+AUD/USD: M30. H1. H2. H4- H8- sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
-USD/CAD: M30- H1- H2. H4. H8. sin dirección clara. No hay nada abierto. Espera el próximo aviso.
+USD/CAD: M30. H1. H2. H4. H8. sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
 GBP/AUD: M30. H1. H2. H4+ H8+ sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
-GBP/CAD: M30. H1- H2- H4- H8- sin dirección clara. El sistema está en CORTO desde el 03/12 01:00 a 1.85240. Si no entraste, no entres ahora: espera al próximo aviso.
+GBP/CAD: M30. H1. H2. H4- H8- sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
-USD/CNH: M30+ H1. H2. H4. H8. sin dirección clara. No hay nada abierto. Espera el próximo aviso.
+USD/CNH: M30+ H1+ H2. H4. H8. sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
-EUR/CNH: M30. H1. H2. H4- H8- sin dirección clara. No hay nada abierto. Espera el próximo aviso.
+EUR/CNH: M30. H1. H2. H4. H8- sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
 USD/CHF: M30. H1+ H2+ H4+ H8+ sin dirección clara. El sistema está en LARGO desde el 01/12 14:30 a 0.84301. Si no entraste, no entres ahora: espera al próximo aviso.
 
-EUR/CHF: M30+ H1+ H2. H4. H8. sin dirección clara. No hay nada abierto. Espera el próximo aviso.
+EUR/CHF: M30+ H1+ H2+ H4. H8. sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
 GBP/CHF: M30+ H1+ H2+ H4+ H8+ ALCISTA ⬆️. El sistema está en LARGO desde el 07/12 01:00 a 1.10840. Si no entraste, no entres ahora: espera al próximo aviso.
