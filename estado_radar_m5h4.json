@@ -15,7 +15,7 @@
  "USD/CAD": 0,
  "USD/CHF": 0,
  "USD/CNH": 0,
- "USD/JPY": 0,
+ "USD/JPY": 1,
  "BITCOIN": 0,
  "ORO": 0,
  "PALADIO": 0,
@@ -33,7 +33,7 @@
  "CHF/JPY": 0,
  "DIA (SUPERMERCADOS D": 0,
  "IBERDROLA": 0,
- "ANTHROPIC, PBC": 1,
+ "ANTHROPIC, PBC": 0,
  "MSCI ACWI": 0,
  "MSCI ACWI IMI EX US": 0
 }
