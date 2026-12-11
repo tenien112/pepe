@@ -10,9 +10,9 @@ PLATINO: baja ⬇️. El sistema está en CORTO desde el 11/12 03:00 a 1271.20. 
 
 PALADIO: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
-ETHEREUM: 🔔 CIERRA EL CORTO. El sistema lo cerró el 09/12 09:00 a 1436.88 (abierto el 09/12 07:00 a 1418.78, pierdes unos 18.10 por unidad). Si aún lo tienes abierto, ciérralo. Ahora: sin dirección clara.
+ETHEREUM: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
-EUR/USD: baja ⬇️. El sistema está en CORTO desde el 10/12 19:00 a 1.07906. Si no entraste, no entres ahora: espera al próximo aviso.
+EUR/USD: 🔔 CIERRA EL CORTO. El sistema lo cerró el 11/12 10:30 a 1.08285 (abierto el 10/12 19:00 a 1.07906, pierdes unos 38 pips). Si aún lo tienes abierto, ciérralo. Ahora: sin dirección clara.
 
 EUR/GBP: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
@@ -22,15 +22,15 @@ GBP/USD: baja ⬇️. El sistema está en CORTO desde el 10/12 19:00 a 1.29295. 
 
 USD/CNH: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
-EUR/CNH: baja ⬇️. El sistema está en CORTO desde el 10/12 21:00 a 7.19499. Si no entraste, no entres ahora: espera al próximo aviso.
+EUR/CNH: 🔔 CIERRA EL CORTO. El sistema lo cerró el 11/12 10:00 a 7.23667 (abierto el 10/12 21:00 a 7.19499, pierdes unos 417 pips). Si aún lo tienes abierto, ciérralo. Ahora: sin dirección clara.
 
-USD/CHF: sube ⬆️. El sistema está en LARGO desde el 10/12 12:00 a 0.85819. Si no entraste, no entres ahora: espera al próximo aviso.
+USD/CHF: 🔔 CIERRA EL LARGO. El sistema lo cerró el 11/12 10:00 a 0.85667 (abierto el 10/12 12:00 a 0.85819, pierdes unos 15 pips). Si aún lo tienes abierto, ciérralo. Ahora: sin dirección clara.
 
-GBP/CHF: sube ⬆️. El sistema está en LARGO desde el 10/12 11:00 a 1.11860. Si no entraste, no entres ahora: espera al próximo aviso.
+GBP/CHF: 🔔 CIERRA EL LARGO. El sistema lo cerró el 11/12 07:30 a 1.11522 (abierto el 10/12 11:00 a 1.11860, pierdes unos 34 pips). Si aún lo tienes abierto, ciérralo. Ahora: sin dirección clara.
 
 EUR/CHF: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
-USD/JPY: sube ⬆️. El sistema está en LARGO desde el 10/12 12:30 a 161.168. Si no entraste, no entres ahora: espera al próximo aviso.
+USD/JPY: 🔔 CIERRA EL LARGO. El sistema lo cerró el 11/12 09:30 a 161.109 (abierto el 10/12 12:30 a 161.168, pierdes unos 6 pips). Si aún lo tienes abierto, ciérralo. Ahora: sin dirección clara.
 
 EUR/CAD: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
