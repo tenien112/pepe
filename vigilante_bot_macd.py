@@ -2,7 +2,7 @@
 VIGILANTE BOT MAYORÍA + MACD by Lorenzo (13/12/2026)
 Mira M30, H1, H2, H4 y H8 con los 4 indicadores de siempre (los mismos del radar).
 «Última temporalidad cambiada» = la que cambió de estado más recientemente (si empatan, la más corta).
-Su MACD = histograma MACD (12, 26, 9) = MACD − señal (las barras), en su última vela ya cerrada.
+Su MACD = línea MACD (12, 26, 9) frente al cero, en su última vela ya cerrada (estudio 13/12: la mejor).
 13/12/2026: la temporalidad se FIJA al entrar y la salida mira SOLO el MACD de esa temporalidad.
   - ABRE LARGO:  TODAS (5 de 5) ALCISTAS y ese MACD positivo.
   - CIERRA LARGO: el MACD de la temporalidad de la entrada negativo.
@@ -46,7 +46,7 @@ def simular(series):
             desde[k] = cierre[k] if k == 0 or st[k] != st[k - 1] else desde[k - 1]
         c = np.asarray(s.values, dtype=float)
         linea = ema(c, 12) - ema(c, 26)
-        macd = linea - ema(linea, 9)          # histograma (MACD − señal)
+        macd = linea                          # línea MACD (por encima/debajo del cero)
         tablas.append((nombre, cierre, st, desde, macd))
 
     base, bmins = TFS[0]
