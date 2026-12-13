@@ -3,9 +3,9 @@ VIGILANTE BOT MAYORÍA + MACD by Lorenzo (13/12/2026)
 Mira M30, H1, H2, H4 y H8 con los 4 indicadores de siempre (los mismos del radar).
 «Última temporalidad cambiada» = la que cambió de estado más recientemente (si empatan, la más corta).
 Su MACD = línea MACD (12, 26, 9) de esa temporalidad en su última vela ya cerrada.
-  - ABRE LARGO:  más de la mitad (3 de 5) ALCISTAS y ese MACD positivo.
+  - ABRE LARGO:  TODAS (5 de 5) ALCISTAS y ese MACD positivo.
   - CIERRA LARGO: ese MACD negativo.
-  - ABRE CORTO:  más de la mitad BAJISTAS y ese MACD negativo.
+  - ABRE CORTO:  TODAS BAJISTAS y ese MACD negativo.
   - CIERRA CORTO: ese MACD positivo.
   - Si al cerrar ya se cumple lo contrario, da la vuelta en ese mismo momento.
 Se revisa al cierre de cada vela de M30. Es el mismo algoritmo que dibuja el gráfico de la app.
@@ -80,10 +80,10 @@ def simular(series):
             eventos.append({"t": t, "tipo": "CIERRA VENTA", "precio": precio, "entrada": entrada, **info})
             pos = 0; entrada = None
         if pos == 0:
-            if nL > mitad and m > 0:
+            if nL == len(TFS) and m > 0:   # 13/12/2026: TODAS del mismo color
                 pos = 1; entrada = (t, precio)
                 eventos.append({"t": t, "tipo": "COMPRA", "precio": precio, **info})
-            elif nC > mitad and m < 0:
+            elif nC == len(TFS) and m < 0:
                 pos = -1; entrada = (t, precio)
                 eventos.append({"t": t, "tipo": "VENDE", "precio": precio, **info})
         ult = {"t": t, "pos": pos, "entrada": entrada, "precio": precio, **info}
