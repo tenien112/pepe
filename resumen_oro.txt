@@ -34,10 +34,10 @@ USD/JPY: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
 EUR/CAD: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
-EUR/AUD: 🔔 CIERRA EL LARGO. El sistema lo cerró el 11/12 17:00 a 1.65340 (abierto el 10/12 18:00 a 1.65510, pierdes unos 17 pips). Si aún lo tienes abierto, ciérralo. Ahora: sin dirección clara.
+EUR/AUD: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
 GBP/CAD: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
-GBP/AUD: 🔔 CIERRA EL LARGO. El sistema lo cerró el 11/12 14:30 a 1.98268 (abierto el 10/12 19:00 a 1.98396, pierdes unos 13 pips). Si aún lo tienes abierto, ciérralo. Ahora: sin dirección clara.
+GBP/AUD: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
 GBP/JPY: baja ⬇️. El sistema está en CORTO desde el 11/12 21:00 a 208.446. Si no entraste, no entres ahora: espera al próximo aviso.
