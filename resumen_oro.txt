@@ -22,7 +22,7 @@ GBP/USD: baja ⬇️. El sistema está en CORTO desde el 11/12 16:30 a 1.29304. 
 
 USD/CNH: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
-EUR/CNH: 🔔 CIERRA EL CORTO. El sistema lo cerró el 11/12 10:00 a 7.23667 (abierto el 10/12 21:00 a 7.19499, pierdes unos 417 pips). Si aún lo tienes abierto, ciérralo. Ahora: sin dirección clara.
+EUR/CNH: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
 USD/CHF: sube ⬆️. El sistema está en LARGO desde el 11/12 19:30 a 0.86265. Si no entraste, no entres ahora: espera al próximo aviso.
 
@@ -30,7 +30,7 @@ GBP/CHF: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
 EUR/CHF: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
-USD/JPY: 🔔 CIERRA EL LARGO. El sistema lo cerró el 11/12 09:30 a 161.109 (abierto el 10/12 12:30 a 161.168, pierdes unos 6 pips). Si aún lo tienes abierto, ciérralo. Ahora: sin dirección clara.
+USD/JPY: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
 EUR/CAD: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
