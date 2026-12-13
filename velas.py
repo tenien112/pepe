@@ -1,7 +1,8 @@
 # Guarda las últimas velas (OHLC) de todos los mercados en velas/<SIMBOLO>.json
 # para que la app BOLSA-LORENCITO dibuje su propio gráfico con la línea vertical del último cambio.
 # Se ejecuta al final de las pruebas manuales (las que lanza la app).
-import os, json, time
+import os, json, time, warnings
+warnings.filterwarnings("ignore", message=".*origin.*")
 import numpy as np, pandas as pd, yfinance as yf
 from alertas_forex import indicadores_serie, BF, BS, BG, NL, EB, EC, INVERTIR   # el mismo cálculo de los radares
 from alertas_forex import FAV_INFO   # favoritos de BUSCAR VALOR que la app ha metido en los radares
@@ -17,7 +18,8 @@ MERCADOS = {
 }
 # Mismo histórico que los radares, para que el estado de cada vela salga igual que en el radar
 DESCARGAS = [("5m", "60d", 5), ("15m", "60d", 15), ("30m", "60d", 30), ("1h", "730d", 60)]
-AGRUPAR = [(120, "2h"), (240, "4h"), (480, "8h")]   # se sacan de H1, igual que en los radares
+AGRUPAR = [(120, "2h"), (240, "4h"), (480, "8h"), (1440, "24h"), (10080, "W-MON")]   # se sacan de H1, igual que en los radares
+# 13/12/2026: también D1 (1440) y semanal W1 (10080, semanas de lunes a lunes) para el gráfico de la app
 MAX_VELAS = 400
 
 def limpia(d):
@@ -162,7 +164,7 @@ def guarda(nombre, series, ahora, fuente, ruta, extra=None):
     for mins, d in series.items():
         sal["tf"][str(mins)] = a_lista(d)
     # Desde la vela más antigua que se guarda (la de H8 suele ser la más lejana)
-    desde = min((v[0][0] for v in sal["tf"].values() if v), default=0)
+    desde = min((v[0][0] for k, v in sal["tf"].items() if v and int(k) <= 480), default=0)   # D1/W1 no cuentan: irían muy atrás
     for mins, d in series.items():
         try:
             sal["radar"][str(mins)] = cambios(d, mins, ahora, desde)
