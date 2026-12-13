@@ -2,11 +2,12 @@
 VIGILANTE BOT MAYORÍA + MACD by Lorenzo (13/12/2026)
 Mira M30, H1, H2, H4 y H8 con los 4 indicadores de siempre (los mismos del radar).
 «Última temporalidad cambiada» = la que cambió de estado más recientemente (si empatan, la más corta).
-Su MACD = línea MACD (12, 26, 9) de esa temporalidad en su última vela ya cerrada.
+Su MACD = histograma MACD (12, 26, 9) = MACD − señal (las barras), en su última vela ya cerrada.
+13/12/2026: la temporalidad se FIJA al entrar y la salida mira SOLO el MACD de esa temporalidad.
   - ABRE LARGO:  TODAS (5 de 5) ALCISTAS y ese MACD positivo.
-  - CIERRA LARGO: ese MACD negativo.
+  - CIERRA LARGO: el MACD de la temporalidad de la entrada negativo.
   - ABRE CORTO:  TODAS BAJISTAS y ese MACD negativo.
-  - CIERRA CORTO: ese MACD positivo.
+  - CIERRA CORTO: el MACD de la temporalidad de la entrada positivo.
   - Si al cerrar ya se cumple lo contrario, da la vuelta en ese mismo momento.
 Se revisa al cierre de cada vela de M30. Es el mismo algoritmo que dibuja el gráfico de la app.
 
@@ -44,7 +45,8 @@ def simular(series):
         for k in range(len(st)):
             desde[k] = cierre[k] if k == 0 or st[k] != st[k - 1] else desde[k - 1]
         c = np.asarray(s.values, dtype=float)
-        macd = ema(c, 12) - ema(c, 26)
+        linea = ema(c, 12) - ema(c, 26)
+        macd = linea - ema(linea, 9)          # histograma (MACD − señal)
         tablas.append((nombre, cierre, st, desde, macd))
 
     base, bmins = TFS[0]
@@ -53,7 +55,7 @@ def simular(series):
     inicio = tiempos[-1] - pd.Timedelta(days=DIAS_SIM)
     mitad = len(TFS) / 2
 
-    eventos = []; pos = 0; entrada = None; ult = None
+    eventos = []; pos = 0; entrada = None; ult = None; kpos = None
     for t, precio in zip(tiempos, precios):
         if t < inicio:
             continue
@@ -73,18 +75,21 @@ def simular(series):
         m = mac[u]; tf_u = TFS[u][0]
         nL = sum(1 for e in est if e == 1); nC = sum(1 for e in est if e == -1)
         info = {"est": est, "tf": tf_u, "macd": m, "nL": nL, "nC": nC}
-        if pos == 1 and m < 0:
-            eventos.append({"t": t, "tipo": "CIERRA COMPRA", "precio": precio, "entrada": entrada, **info})
-            pos = 0; entrada = None
-        elif pos == -1 and m > 0:
-            eventos.append({"t": t, "tipo": "CIERRA VENTA", "precio": precio, "entrada": entrada, **info})
-            pos = 0; entrada = None
+        if pos != 0:
+            ms = mac[kpos]
+            infs = {**info, "tf": TFS[kpos][0], "macd": ms}
+            if pos == 1 and ms < 0:
+                eventos.append({"t": t, "tipo": "CIERRA COMPRA", "precio": precio, "entrada": entrada, **infs})
+                pos = 0; entrada = None; kpos = None
+            elif pos == -1 and ms > 0:
+                eventos.append({"t": t, "tipo": "CIERRA VENTA", "precio": precio, "entrada": entrada, **infs})
+                pos = 0; entrada = None; kpos = None
         if pos == 0:
             if nL == len(TFS) and m > 0:   # 13/12/2026: TODAS del mismo color
-                pos = 1; entrada = (t, precio)
+                pos = 1; entrada = (t, precio); kpos = u
                 eventos.append({"t": t, "tipo": "COMPRA", "precio": precio, **info})
             elif nC == len(TFS) and m < 0:
-                pos = -1; entrada = (t, precio)
+                pos = -1; entrada = (t, precio); kpos = u
                 eventos.append({"t": t, "tipo": "VENDE", "precio": precio, **info})
         ult = {"t": t, "pos": pos, "entrada": entrada, "precio": precio, **info}
     return eventos, ult
@@ -106,7 +111,7 @@ def txt_por(ev):
     """Por qué: cuántas temporalidades van en cada sentido y el MACD de la última cambiada."""
     # sin las palabras alcista/bajista: la app colorea cada línea por esas palabras y por LARGO/CORTO
     return (f"verdes {ev['nL']}/{len(TFS)}, rojas {ev['nC']}/{len(TFS)} · "
-            f"MACD de {ev['tf']} (última cambiada) {'positivo' if ev['macd'] > 0 else 'negativo'}")
+            f"MACD de {ev['tf']} {'positivo' if ev['macd'] > 0 else 'negativo'}")
 
 
 ETIQUETA = {"COMPRA": "ABRE LARGO", "VENDE": "ABRE CORTO",
