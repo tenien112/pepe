@@ -36,12 +36,25 @@ jobs:
       RADAR_FUENTE: ctrader
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 50
+      # 13/12/2026: para gastar menos minutos de GitHub. Si otra ejecución acaba de guardar velas (hace menos
+      # de 2,5 min: el radar y la app piden velas casi a la vez), esta no vuelve a descargarlo todo.
+      - name: ¿Velas recién guardadas?
+        id: fresco
+        run: |
+          ult=$(git log -1 --format=%ct -- velas_ct || echo 0); edad=$(( $(date +%s) - ${ult:-0} ))
+          echo "Últimas velas guardadas hace $edad s"
+          if [ "$edad" -lt 150 ]; then echo "saltar=si" >> "$GITHUB_OUTPUT"; echo "Recién guardadas: no se repite"; fi
       - uses: actions/setup-python@v5
+        if: steps.fresco.outputs.saltar != 'si'
         with:
           python-version: "3.12"
           cache: pip
       - run: pip install -r requirements.txt
+        if: steps.fresco.outputs.saltar != 'si'
       - name: Guardar velas para el gráfico de la app BOLSA
+        if: steps.fresco.outputs.saltar != 'si'
         run: |
           python velas.py
           git config user.name "vigilante-velas"
