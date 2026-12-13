@@ -1,0 +1,52 @@
+name: Vigilante BOT MATERIAS PRIMAS + MACD
+
+# 13/12/2026: misma estrategia que el BOT MAYORÍA + MACD, solo en oro, plata, platino, paladio, petróleo,
+# bitcoin y ethereum. Se ejecuta solo cada 4 horas (6 veces al día, ~1 min cada vez) y avisa por ntfy
+# únicamente cuando hay que ABRIR o CERRAR. Desde la app (prueba) manda además el estado de cada mercado.
+on:
+  schedule:
+    - cron: "23 */4 * * *"
+  workflow_dispatch:
+    inputs:
+      prueba:
+        description: "Enviar aviso de prueba con el estado actual"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ${{ github.workflow }}
+  cancel-in-progress: false
+
+jobs:
+  vigilar:
+    runs-on: ubuntu-latest
+    env:
+      CTRADER_CLIENT_SECRET: ${{ secrets.CTRADER_CLIENT_SECRET }}
+      RADAR_FUENTE: ctrader      # precios de cTrader; Yahoo solo de reserva (y para el platino)
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Ejecutar vigilante BOT MATERIAS PRIMAS + MACD
+        run: |
+          if [ "${{ github.event.inputs.prueba }}" = "true" ]; then
+            python vigilante_bot_macd.py --materias --prueba || (sleep 30 && python vigilante_bot_macd.py --materias --prueba)
+          else
+            python vigilante_bot_macd.py --materias || (sleep 30 && python vigilante_bot_macd.py --materias)
+          fi
+      - name: Guardar hora del último aviso
+        run: |
+          if [ -n "$(git status --porcelain estado_bot_materias.json)" ]; then
+            git config user.name "vigilante-bot-materias"
+            git config user.email "vigilante-bot-materias@users.noreply.github.com"
+            git add estado_bot_materias.json
+            git commit -m "Vigilante BOT MATERIAS PRIMAS + MACD: último aviso"
+            for i in 1 2 3 4 5; do git pull --rebase -X theirs origin main && git push origin HEAD:main && break; sleep $((RANDOM % 5 + 2)); done
+          fi

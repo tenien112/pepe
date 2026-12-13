@@ -32,6 +32,13 @@ DIAS_SIM = 25                          # días de M30 que se re-simulan en cada 
 VENTANA_H = 8                          # se avisan señales de como mucho hace 8 h (por retrasos de GitHub)
 ESTADO = os.path.join(os.path.dirname(os.path.abspath(__file__)), "estado_bot_macd.json")
 
+# 13/12/2026: «--materias» = BOT MATERIAS PRIMAS + MACD: la MISMA estrategia, solo en oro, plata, platino,
+# paladio, petróleo, bitcoin y ethereum (en la simulación de 16 meses las divisas perdían). Se ejecuta solo cada 4 h.
+if "--materias" in sys.argv:
+    NOMBRE = "BOT MATERIAS PRIMAS + MACD"
+    MERCADOS = {m: t for m, t in MERCADOS.items() if m not in FOREX}
+    ESTADO = os.path.join(os.path.dirname(os.path.abspath(__file__)), "estado_bot_materias.json")
+
 
 def simular(series):
     """Devuelve (eventos, último estado)."""
