@@ -2,11 +2,11 @@ ORO: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
 PLATA: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
-PLATINO: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
+PLATINO: sin dirección clara. El sistema está en CORTO desde el 11/12 03:00 a 1271.20. Si no entraste, no entres ahora: espera al próximo aviso.
 
 PALADIO: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
-PETRÓLEO WTI: baja ⬇️. El sistema está en CORTO desde el 07/12 17:00 a 83.44. Si no entraste, no entres ahora: espera al próximo aviso.
+PETRÓLEO WTI: baja ⬇️. El sistema está en CORTO desde el 10/12 20:00 a 82.33. Si no entraste, no entres ahora: espera al próximo aviso.
 
 BITCOIN: sin dirección clara. No hay nada abierto. Espera el próximo aviso.
 
