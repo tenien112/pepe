@@ -1,0 +1,48 @@
+name: Vigilante RADAR M5-M30-H1-H2-H4-H8-D1
+
+on:
+  # Solo se lanza a mano desde la app BOLSA-LORENZITO
+  workflow_dispatch:
+    inputs:
+      prueba:
+        description: "Enviar aviso de prueba con el estado actual"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ${{ github.workflow }}
+  cancel-in-progress: false
+
+jobs:
+  vigilar:
+    runs-on: ubuntu-latest
+    env:
+      CTRADER_CLIENT_SECRET: ${{ secrets.CTRADER_CLIENT_SECRET }}
+      RADAR_FUENTE: ctrader      # radares y robots con precios de cTrader; Yahoo solo de reserva si cTrader falla
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Ejecutar vigilante RADAR M5-M30-H1-H2-H4-H8-D1
+        run: |
+          if [ "${{ github.event.inputs.prueba }}" = "true" ]; then
+            python vigilante_radar_m5d1.py --prueba || (sleep 30 && python vigilante_radar_m5d1.py --prueba)
+          else
+            python vigilante_radar_m5d1.py || (sleep 30 && python vigilante_radar_m5d1.py)
+          fi
+      - name: Guardar hora del último aviso
+        run: |
+          if [ -n "$(git status --porcelain estado_radar_m5d1.json)" ]; then
+            git config user.name "vigilante-radar-m5d1"
+            git config user.email "vigilante-radar-m5d1@users.noreply.github.com"
+            for f in estado_radar_m5d1.json; do [ -f "$f" ] && git add "$f"; done
+            git commit -m "Vigilante RADAR M5-M30-H1-H2-H4-H8-D1: último aviso"
+            for i in 1 2 3 4 5; do git pull --rebase -X theirs origin main && git push origin HEAD:main && break; sleep $((RANDOM % 5 + 2)); done
+          fi
