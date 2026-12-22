@@ -3,20 +3,7 @@ name: Velas para el gráfico de la app BOLSA
 # 16/11/2026: antes cada radar/robot guardaba las velas al final y la app tenía que esperar ~2 min más.
 # Ahora el radar/robot termina en cuanto tiene el resultado, y las velas se guardan aquí, aparte, justo después.
 on:
-  workflow_run:
-    workflows:
-      - "Vigilante BOT COMMODITIES"
-      - "Vigilante COMMODITIES RADAR 5 TEMPORALIDADES 2 SALIDAS"
-      - "Vigilante FOREX RADAR 5 TEMPORALIDADES 2 SALIDAS"
-      - "Vigilante RADAR M30-H1-H2-H4"
-      - "Vigilante RADAR M5-M15-M30-H1"
-      - "Vigilante RADAR M5-M30-H1-H2"
-      - "Vigilante RADAR M5-M30-H1-H2-H4"
-      - "Vigilante RADAR M5-M15-M30"
-      - "Vigilante RADAR M5-M15-M30-H1-H2-H4"
-      - "Vigilante BOT COMPRAVENTA"
-      - "Vigilante RADAR CAMBIO TENDENCIAS"
-    types: [completed]
+  # 22/12/2026: ya no se repite sola al acabar cada radar; la pide la app (como mucho una vez cada 10 min)
   workflow_dispatch:
 
 permissions:
@@ -28,7 +15,6 @@ concurrency:
 
 jobs:
   velas:
-    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     env:
@@ -37,15 +23,16 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: main        # lo último de verdad: si esperó en cola, así ve las velas que se acaban de guardar
           fetch-depth: 50
       # 13/12/2026: para gastar menos minutos de GitHub. Si otra ejecución acaba de guardar velas (hace menos
-      # de 2,5 min: el radar y la app piden velas casi a la vez), esta no vuelve a descargarlo todo.
+      # de 5 min: el radar y la app piden velas casi a la vez), esta no vuelve a descargarlo todo.
       - name: ¿Velas recién guardadas?
         id: fresco
         run: |
           ult=$(git log -1 --format=%ct -- velas_ct || echo 0); edad=$(( $(date +%s) - ${ult:-0} ))
           echo "Últimas velas guardadas hace $edad s"
-          if [ "$edad" -lt 150 ]; then echo "saltar=si" >> "$GITHUB_OUTPUT"; echo "Recién guardadas: no se repite"; fi
+          if [ "$edad" -lt 300 ]; then echo "saltar=si" >> "$GITHUB_OUTPUT"; echo "Recién guardadas: no se repite"; fi
       - uses: actions/setup-python@v5
         if: steps.fresco.outputs.saltar != 'si'
         with:
